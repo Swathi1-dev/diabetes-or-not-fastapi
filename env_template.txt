@@ -1,0 +1,6 @@
+dataset_path=dataset path
+log_path=log path
+test_size=0.25
+random_state=42
+target="Outcome"
+model_pth=model path

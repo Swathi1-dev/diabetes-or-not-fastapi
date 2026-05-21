@@ -1,0 +1,82 @@
+2026-05-21 20:22:16,507 - INFO - loading the data
+2026-05-21 20:22:16,577 - INFO - Data loading successfully
+2026-05-21 20:22:16,594 - INFO - Successfully splitted the data into x an y
+2026-05-21 20:22:56,707 - INFO - loading the data
+2026-05-21 20:22:56,714 - INFO - Data loading successfully
+2026-05-21 20:22:56,717 - INFO - Successfully splitted the data into x an y
+2026-05-21 20:22:56,737 - INFO - Successfully splitted the data into train and test
+2026-05-21 20:23:55,755 - INFO - loading the data
+2026-05-21 20:23:55,762 - INFO - Data loading successfully
+2026-05-21 20:23:55,764 - INFO - Successfully splitted the data into x an y
+2026-05-21 20:23:55,768 - INFO - Successfully splitted the data into train and test
+2026-05-21 20:25:53,056 - INFO - loading the data
+2026-05-21 20:25:53,096 - INFO - Data loading successfully
+2026-05-21 20:25:53,104 - INFO - Successfully splitted the data into x an y
+2026-05-21 20:25:53,114 - INFO - Successfully splitted the data into train and test
+2026-05-21 20:25:53,155 - INFO - Model trained successffully
+2026-05-21 20:25:53,155 - INFO - Evaluating
+2026-05-21 20:25:53,182 - INFO - Evaluated
+2026-05-21 20:26:20,209 - INFO - loading the data
+2026-05-21 20:26:20,215 - INFO - Data loading successfully
+2026-05-21 20:26:20,217 - INFO - Successfully splitted the data into x an y
+2026-05-21 20:26:20,221 - INFO - Successfully splitted the data into train and test
+2026-05-21 20:26:20,232 - INFO - Model trained successffully
+2026-05-21 20:26:20,233 - INFO - Evaluating
+2026-05-21 20:26:20,256 - INFO - Evaluated
+2026-05-21 20:26:52,055 - INFO - loading the data
+2026-05-21 20:26:52,061 - INFO - Data loading successfully
+2026-05-21 20:26:52,063 - INFO - Successfully splitted the data into x an y
+2026-05-21 20:26:52,066 - INFO - Successfully splitted the data into train and test
+2026-05-21 20:26:52,116 - INFO - Model trained successffully
+2026-05-21 20:26:52,133 - INFO - Evaluating
+2026-05-21 20:26:52,165 - INFO - Evaluated
+2026-05-21 20:27:53,954 - INFO - loading the data
+2026-05-21 20:27:53,960 - INFO - Data loading successfully
+2026-05-21 20:27:53,961 - INFO - Successfully splitted the data into x an y
+2026-05-21 20:27:53,964 - INFO - Successfully splitted the data into train and test
+2026-05-21 20:27:53,972 - INFO - Model trained successffully
+2026-05-21 20:27:53,973 - INFO - Evaluating
+2026-05-21 20:27:53,990 - INFO - Evaluated
+2026-05-21 20:27:53,992 - INFO - Model saved
+2026-05-21 21:01:04,855 - INFO - loading the data
+2026-05-21 21:01:04,927 - INFO - Data loading successfully
+2026-05-21 21:01:04,933 - INFO - Successfully splitted the data into x an y
+2026-05-21 21:01:04,945 - INFO - Successfully splitted the data into train and test
+2026-05-21 21:01:04,974 - INFO - Model trained successffully
+2026-05-21 21:01:04,976 - INFO - Evaluating
+2026-05-21 21:01:05,073 - INFO - Evaluated
+2026-05-21 21:01:05,084 - INFO - Model saved
+2026-05-21 21:01:56,899 - INFO - loading the data
+2026-05-21 21:01:56,911 - INFO - Data loading successfully
+2026-05-21 21:01:56,914 - INFO - Successfully splitted the data into x an y
+2026-05-21 21:01:56,917 - INFO - Successfully splitted the data into train and test
+2026-05-21 21:01:56,999 - INFO - Model trained successffully
+2026-05-21 21:01:56,999 - INFO - Evaluating
+2026-05-21 21:01:57,031 - INFO - Evaluated
+2026-05-21 21:01:57,033 - INFO - Model saved
+2026-05-21 21:09:04,518 - INFO - loading the data
+2026-05-21 21:09:04,540 - INFO - Data loading successfully
+2026-05-21 21:09:04,547 - INFO - Successfully splitted the data into x an y
+2026-05-21 21:09:04,554 - INFO - Successfully splitted the data into train and test
+2026-05-21 21:09:04,614 - INFO - Model trained successffully
+2026-05-21 21:09:04,615 - INFO - Evaluating
+2026-05-21 21:09:04,633 - INFO - Evaluated
+2026-05-21 21:09:04,634 - INFO - Model saved
+2026-05-21 21:10:15,567 - INFO - loading the data
+2026-05-21 21:10:15,586 - INFO - Data loading successfully
+2026-05-21 21:10:15,592 - INFO - Successfully splitted the data into x an y
+2026-05-21 21:10:15,601 - INFO - Successfully splitted the data into train and test
+2026-05-21 21:10:15,659 - INFO - Model trained successffully
+2026-05-21 21:10:15,659 - INFO - Evaluating
+2026-05-21 21:10:15,684 - INFO - Evaluated
+2026-05-21 21:10:15,685 - INFO - Model saved
+2026-05-21 21:10:15,689 - INFO - Model loaded
+2026-05-21 21:11:19,781 - INFO - loading the data
+2026-05-21 21:11:19,784 - INFO - Data loading successfully
+2026-05-21 21:11:19,785 - INFO - Successfully splitted the data into x an y
+2026-05-21 21:11:19,787 - INFO - Successfully splitted the data into train and test
+2026-05-21 21:11:19,832 - INFO - Model trained successffully
+2026-05-21 21:11:19,832 - INFO - Evaluating
+2026-05-21 21:11:19,847 - INFO - Evaluated
+2026-05-21 21:11:19,849 - INFO - Model saved
+2026-05-21 21:11:19,851 - INFO - Model loaded
